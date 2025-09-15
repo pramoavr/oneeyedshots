@@ -1,0 +1,25 @@
+baseURL = "https://oneeyedshots.in/"
+title = "OneEyedShots"
+theme = "PaperMod"
+languageCode = "en-us"
+
+[params]
+  author = "Pramoth Thangavel"
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  defaultTheme = "light"
+  disableThemeToggle = false
+
+[menu]
+  [[menu.main]]
+    name = "Travel Photography"
+    url = "/tags/photography/"
+  [[menu.main]]
+    name = "Travel Stories"
+    url = "/tags/travel/"
+  [[menu.main]]
+    name = "My DIY Projects"
+    url = "/tags/tech/"
+  [[menu.main]]
+    name = "About Me"
+    url = "/about/"
