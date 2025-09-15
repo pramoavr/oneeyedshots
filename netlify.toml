@@ -3,5 +3,5 @@
   command = "hugo"
 
 [context.production.environment]
-  HUGO_VERSION = "0.111.3"  # use the latest stable Hugo version or your local version
+  HUGO_VERSION = "0.150.0"  # use the latest stable Hugo version or your local version
   HUGO_ENV = "production"
