@@ -1,0 +1,7 @@
+[build]
+  publish = "public"
+  command = "hugo"
+
+[context.production.environment]
+  HUGO_VERSION = "0.111.3"  # use the latest stable Hugo version or your local version
+  HUGO_ENV = "production"

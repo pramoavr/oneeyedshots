@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on OneEyedShots</title>
-    <link>http://localhost:1313/post/</link>
+    <link>https://oneeyedshots.in/post/</link>
     <description>Recent content in Posts on OneEyedShots</description>
     <generator>Hugo -- 0.150.0</generator>
     <language>en-us</language>
     <lastBuildDate>Sun, 14 Sep 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://oneeyedshots.in/post/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hello World</title>
-      <link>http://localhost:1313/post/hello-world/</link>
+      <link>https://oneeyedshots.in/post/hello-world/</link>
       <pubDate>Sun, 14 Sep 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/post/hello-world/</guid>
+      <guid>https://oneeyedshots.in/post/hello-world/</guid>
       <description>&lt;p&gt;Welcome to my tech blog!&lt;/p&gt;</description>
     </item>
   </channel>
